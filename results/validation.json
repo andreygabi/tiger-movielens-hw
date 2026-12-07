@@ -1,0 +1,108 @@
+{
+  "python": "3.11.18",
+  "torch": "2.7.1",
+  "device": "cpu",
+  "threads": 2,
+  "seed": 42,
+  "epochs": 8,
+  "popularity_val": {
+    "metrics": {
+      "Recall@5": 0.016967126193001062,
+      "NDCG@5": 0.010726930533412454,
+      "Recall@10": 0.033934252386002124,
+      "NDCG@10": 0.016352137009861396
+    },
+    "evaluation_seconds": 0.000831125071272254,
+    "training_seconds": 0.00440958293620497
+  },
+  "bert4rec_val": {
+    "metrics": {
+      "Recall@5": 0.05408271474019088,
+      "NDCG@5": 0.03405180325172415,
+      "Recall@10": 0.0975609756097561,
+      "NDCG@10": 0.04805147415709875
+    },
+    "evaluation_seconds": 0.4272872080327943
+  },
+  "train_seconds": 855.0336652910337,
+  "tokenizer": {
+    "levels": 3,
+    "entries_per_level": 16,
+    "used_entries": [
+      16,
+      16,
+      16
+    ],
+    "collision_fraction": 0.5850178359096314,
+    "colliding_items": 984,
+    "max_collision_group": 9,
+    "reconstruction_mse": 0.05526222661137581
+  },
+  "training_examples": 97171,
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 1.9024526192972615
+    },
+    {
+      "epoch": 2,
+      "loss": 1.7066528785016615
+    },
+    {
+      "epoch": 3,
+      "loss": 1.6537662323043016
+    },
+    {
+      "epoch": 4,
+      "loss": 1.6248011438031331
+    },
+    {
+      "epoch": 5,
+      "loss": 1.6054751284557662
+    },
+    {
+      "epoch": 6,
+      "loss": 1.5918118638184389
+    },
+    {
+      "epoch": 7,
+      "loss": 1.5792784899314627
+    },
+    {
+      "epoch": 8,
+      "loss": 1.5707578989091096
+    }
+  ],
+  "config": {
+    "levels": 3,
+    "entries": 16,
+    "latent_dim": 32,
+    "hidden": 64,
+    "max_history": 20,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "rq_epochs": 120,
+    "ae_epochs": 30,
+    "threads": 2
+  },
+  "tiger_beam_10_val": {
+    "metrics": {
+      "Recall@5": 0.04029692470837752,
+      "NDCG@5": 0.02504866359745986,
+      "Recall@10": 0.06468716861081654,
+      "NDCG@10": 0.0327649574659996
+    },
+    "evaluation_seconds": 3.3651254589203745
+  },
+  "tiger_beam_30_val": {
+    "metrics": {
+      "Recall@5": 0.03923647932131495,
+      "NDCG@5": 0.025156087866218386,
+      "Recall@10": 0.0689289501590668,
+      "NDCG@10": 0.03448381848920314
+    },
+    "evaluation_seconds": 4.23480199999176
+  },
+  "selected_beam": 30,
+  "selection_metric": "NDCG@10"
+}

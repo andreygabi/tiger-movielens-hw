@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "Recall@5": 0.02863202545068929,
+    "NDCG@5": 0.018033866148824816,
+    "Recall@10": 0.05832449628844114,
+    "NDCG@10": 0.02732774652305172
+  },
+  "evaluation_seconds": 4.05014512501657,
+  "seed": 42,
+  "epochs": 8,
+  "beam_size": 30,
+  "training_seconds": 855.0336652910337,
+  "weights": "own model trained on train and selected on validation"
+}
